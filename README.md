@@ -22,7 +22,10 @@ I like systems programming and building things from scratch to see how they work
 - 🏎️ [F1 Strategy Sim](https://github.com/cybs-joe/F1-Sim-) — race strategy simulator in C++ with real race data
   
 ### 🌍 Open Source
-- **CPython** — [PR #162702](https://github.com/python/cpython/pull/162702) (open): fix stale info in `pathlib` `Path.copy`/`move`
+- **CPython** — [PR #162702](https://github.com/python/cpython/pull/162702) (open): fix `Path.copy()` / `Path.move()` same-file check with stale cached info
+- **icalendar** — [PR #1399](https://github.com/PyCalendar/icalendar/pull/1399) (merged): add type hints for `encoding` parameter in `parser_tools`
+- **py-simple-wrap** — [PR #338](https://github.com/sara-czasak/py-simple-wrap/pull/338) (merged): add `run_with_retry` to `easy_async`
+- **py-simple-wrap** — [PR #340](https://github.com/sara-czasak/py-simple-wrap/pull/340) (merged): add `rewrite_text` to `EasyAI`
 
 ### 🖥️ Homelab
 Proxmox server · self-hosted Immich · Pi-hole
