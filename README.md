@@ -4,8 +4,8 @@
 I like systems programming and building things from scratch to see how they work.
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:YOUR@EMAIL.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/yussuf-ismail-81a7ba394"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:j0esec.work@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/cybs-joe"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" /></a>
   <!-- uncomment when ready:
   <a href="https://tryhackme.com/p/YOUR-USER"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=flat&logo=tryhackme&logoColor=white" /></a>
@@ -20,8 +20,7 @@ I like systems programming and building things from scratch to see how they work
 - 🔍 [strace clone](https://github.com/cybs-joe/mystrace) — syscall tracer in C++ using `ptrace`
 - 🐚 [Shell](https://github.com/cybs-joe/Shell-Project) — POSIX shell built from scratch in C++
 - 🏎️ [F1 Strategy Sim](https://github.com/cybs-joe/F1-Sim-) — race strategy simulator in C++ with real race data
-- 📚 [docrag](https://github.com/cybs-joe/docrag) — self-hosted docs MCP server for AI tools
-
+  
 ### 🌍 Open Source
 - **CPython** — [PR #162702](https://github.com/python/cpython/pull/162702) (open): fix stale info in `pathlib` `Path.copy`/`move`
 
