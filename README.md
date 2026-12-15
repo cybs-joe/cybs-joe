@@ -1,34 +1,30 @@
 # Hi 👋, I'm Joe
 
-### CS Student 
+**CS student @ British University in Egypt — cybersecurity track.**
+I like systems programming and building things from scratch to see how they work.
 
 ---
 
-🎯 Focused on cybersecurity, systems programming, and building things from scratch.
+### 🔧 Projects
+- 🔍 [strace clone](https://github.com/cybs-joe/REPO) — syscall tracer in C++ using `ptrace`
+- 🐚 [Shell](https://github.com/cybs-joe/Shell-Project) — POSIX shell built from scratch in C++
+- 🏎️ [F1 Strategy Sim](https://github.com/cybs-joe/F1-Sim-) — race strategy simulator in C++ with real race data
+- 📚 [docrag](https://github.com/cybs-joe/REPO) — self-hosted docs MCP server for AI tools
 
-- 🌱 Learning basics of Cybersecurity, advanced C++, and Python
----
+### 🌍 Open Source
+- **CPython** — [PR #162702](https://github.com/python/cpython/pull/162702) (open): fix stale info in `pathlib` `Path.copy`/`move`
 
-### Projects
-- 🐚 [Shell Project](https://github.com/cybs-joe/Shell-Project) — POSIX shell built from scratch in C++
-- 🏧 [ATM Simulator](https://github.com/cybs-joe/atm-project) — Terminal-based ATM in C++ with SQLite
-- 🔓 [Caesar Cipher](https://github.com/cybs-joe/Cipher) -Caesar cipher encrypt/decrypt C++ tool
+### 🖥️ Homelab
+Proxmox server · self-hosted Immich · Pi-hole
+
 ---
 
 ### Languages & Tools
-
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
-
+(keep your 4 badges, add these if you want)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat&logo=cmake&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=cybs-joe&show_icons=true&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cybs-joe&layout=compact&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=cybs-joe&show_icons=true&hide_border=true&count_private=true&hide_rank=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cybs-joe&layout=compact&hide_border=true&hide=makefile,html,cmake" />
 </p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=cybs-joe&hide_border=true" />
-</p>
-    
